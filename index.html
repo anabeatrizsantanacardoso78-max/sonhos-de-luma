@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sonhos de Luma</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-container">
+    <h1>🌙 Sonhos de Luma</h1>
+    <p class="lore">Ajude Luma a restaurar os sonhos esquecidos clicando nos fragmentos de memória.</p>
+    <div id="game-area"></div>
+    <p id="score">Fragmentos coletados: 0</p>
+    <p id="timer">Tempo restante: 60s</p>
+    <p id="result" class="result-message"></p>
+    <div class="buttons">
+      <button onclick="startGame()">Iniciar Jogo</button>
+      <button onclick="togglePause()" id="pause-button" disabled>Pausar</button>
+      <button onclick="restoreGame()">Restaurar</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
